@@ -1,6 +1,6 @@
 <div align="center">
 
-![Orbit](https://github.com/user-attachments/assets/a79b4cbc-4643-4a32-a17f-c47181b25642)
+<img width="512" height="512" alt="orbit-logo-square" src="https://github.com/user-attachments/assets/460b4583-b67e-4e9b-893b-1da48b5769b8" />
 
 # Orbit
 
